@@ -158,6 +158,8 @@
 16. **[YieldScope](https://yieldscope.io/zh/)**
    加密货币收益比较工具：每日同步 12 家交易所 Earn 利率与 DeFi 池收益，附 A–F 风险评级，支持简体／繁體中文。
 16. **[Chartscout](https://chartscout.io)** - Real-time crypto chart pattern detection and automated trading alerts across multiple exchanges.
+17. **[AssetFeed](https://assetfeed.com)**
+   追踪金融和加密货币信息源对各类资产的看法，并通过远程 MCP 服务提供加密货币、股票、ETF、外汇和大宗商品的市场数据。
 
 
 ## 空投任务与投研工具
