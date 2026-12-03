@@ -71,7 +71,9 @@
   
 ## VPN
 1. **[shadowsocks](https://secure.shadowsocks.au/aff.php?aff=29073)** 需付费，个人用买最低配置就可以了，大概20美金一年。支持多平台，网络稳定，看Youtube高清视频无压力。
-
+    <p align="center">
+    <img src="https://github.com/Tangent-Wei/crypto_info/blob/main/imgs/ss.jpg" alt="vpn" width="310" >
+    </p>  
 ## 虚拟号码
 1. **[sms-activate](https://sms-activate.io/?ref=8252577)** SMS‑Activate 是一个专门出售或租赁虚拟手机号的平台，可以接收一次性短信验证码，常见用途包括注册社交账号、验证在线服务等它支持超过 180 个国家的虚拟号码（包括中国）。价格低，支持支付宝充值。
 
