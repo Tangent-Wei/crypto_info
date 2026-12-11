@@ -160,6 +160,8 @@
 16. **[YieldScope](https://yieldscope.io/zh/)**
    加密货币收益比较工具：每日同步 12 家交易所 Earn 利率与 DeFi 池收益，附 A–F 风险评级，支持简体／繁體中文。
 16. **[Chartscout](https://chartscout.io)** - Real-time crypto chart pattern detection and automated trading alerts across multiple exchanges.
+17. **[AutoCat](https://autocatsol.com/)**
+    免费免注册的 Solana 代币风险面板：粘贴合约地址即给出 0–100 评分与 S–F 安全等级，含捆绑盘／狙击盘 X-Ray、开发者出货雷达、持币簇图与模拟盘竞技场，共 176 个免费工具；数据取自 RugCheck、DexScreener 等公开接口，无需注册或连接钱包。
 
 
 ## 空投任务与投研工具
