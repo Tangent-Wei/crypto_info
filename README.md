@@ -112,6 +112,8 @@
    Web3 项目资料和融资数据平台，可以查询项目团队、融资轮次、投资机构、估值、所属赛道及运营状态，适合研究早期项目和机构投资动向。
 10. **[CoinMarketCal](https://coinmarketcal.com/)**
    加密货币事件日历，收录主网上线、代币解锁、交易所上线、治理投票和产品发布等重要时间节点，适合提前关注可能影响行情的项目事件。
+11. **[CoinPaprika](https://coinpaprika.com/)**
+   提供 12,000 多种加密货币的价格、行情、市值、交易所与市场数据及历史 OHLCV，有免费计划和 API 文档，适合开发者接入行情数据。
 
 
 📌 **建议**：
@@ -160,6 +162,8 @@
 16. **[YieldScope](https://yieldscope.io/zh/)**
    加密货币收益比较工具：每日同步 12 家交易所 Earn 利率与 DeFi 池收益，附 A–F 风险评级，支持简体／繁體中文。
 16. **[Chartscout](https://chartscout.io)** - Real-time crypto chart pattern detection and automated trading alerts across multiple exchanges.
+17. **[DexPaprika](https://dexpaprika.com)**
+   覆盖 30 多条链的 DEX 链上数据 API，提供流动性池、代币价格、交易、OHLCV 和 SSE 价格推送，无需 API Key 即可调用，另提供开源 MCP 服务端。
 
 
 ## 空投任务与投研工具
