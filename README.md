@@ -252,6 +252,8 @@
    实时追踪比特币、以太坊、稳定币等大额交易（如交易所转账、跨链桥转移），常用于判断资金异动与市场潜在波动风险。
 10. **[TokenUnlocks](https://token.unlocks.app/)**
     可视化展示各项目的代币解锁进度与巨鲸释放时间节点，间接判断潜在抛压来源，适合提前规避风险。
+11. **[DexTrading](https://dextrading.com/zh-sg/top-traders)**
+    Solana、以太坊和 BNB Chain 上聪明钱的实时气泡图：已验证钱包正在买入的代币、近期盈利最高的交易员；也可把几个交易员组成一组跟单（多人同时买入才跟进，支持 Solana、BNB Chain、Base），由你自己的 AI 代理检查每笔交易，免费开始。
 
 
 ## 新闻媒体
