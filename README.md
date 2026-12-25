@@ -403,7 +403,7 @@ DeFi（去中心化金融）是一种基于区块链和智能合约技术构建�
 8. **[Aptos Explorer](https://explorer.aptoslabs.com/)**：查询 Aptos 网络交易和账户。
 9. **[TON Viewer](https://tonviewer.com/)**：查询 TON 网络地址和交易。
 10. **[Blockchair](https://blockchair.com/)**：支持 BTC 等多条区块链的综合查询。
-11. **[Blocklattice](https://blocklattice.io/)**：查询 Nano (XNO) 网络的账户、交易和待接收区块；Nano 转账无手续费，约 1 秒确认。
+11. **[Nanexplorer](https://nanexplorer.com/nano)**：查询 Nano (XNO) 网络的账户、交易和待接收区块；Nano 转账无手续费，约 1 秒确认。
 
 查询时要选对链。例如一笔 TRC-20 USDT 转账应该去 TRONSCAN 查询，而不是 Etherscan。区块浏览器只负责展示链上记录，任何主动私聊你并声称可以“加速到账”或“找回资产”的人都需要警惕。
 
